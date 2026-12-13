@@ -10,3 +10,9 @@ set vi-ins-mode-string "\1\e[6 q\2"
 # By default, delay between switching different cursor shapes (cmd and ins mode) is 500ms, which is too slow.
 # Setting it to 10ms.
 set keyseq-timeout 10
+
+# Bind _ to jump to the first char.
+$if mode=vi
+set keymap vi-command
+"_": vi-first-print
+$endif
