@@ -1,4 +1,5 @@
 # ~/.bashrc
+# source ~/.bashrc -> reloads bashrc for current session
 
 ############################################
 # This is slightly modified ubuntu config. #

@@ -1,4 +1,5 @@
 # ~/.inputrc
+# bind -f ~/.inputrc -> reloads inputrc for current session
 
 # Does this work?
 set show-mode-in-prompt on
